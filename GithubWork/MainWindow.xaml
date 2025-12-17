@@ -1,0 +1,20 @@
+﻿<Window x:Class="GithubWork.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:GithubWork"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Label Content="Задание для github
+               " HorizontalAlignment="Center" Margin="0,26,0,0" VerticalAlignment="Top" Width="116"/>
+        <TextBox HorizontalAlignment="Left" Margin="342,149,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="120"/>
+        <Label Content="Логин" HorizontalAlignment="Left" Margin="215,83,0,0" VerticalAlignment="Top"/>
+
+    </Grid>
+    <Label Content="Пароль" HorizontalAlignment="Left" Margin="268,190,0,0" VerticalAlignment="Top"/>
+    <TextBox HorizontalAlignment="Left" Margin="342,198,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120"/>
+    <Label
+Content="Логин" VerticalAlignment="Top" Margin="272,145,0,0" HorizontalAlignment="Left"/>
+</Window>
